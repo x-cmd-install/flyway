@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,226 · **Forks**: 1,637 · **Open issues**: 3,644 · **Contributors**: 123
+- **Stars**: 10,227 · **Forks**: 1,637 · **Open issues**: 3,644 · **Contributors**: 123
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 0 | 2 | 3 | 8 | 0 |
-| last60d | 2026-10-01 | 8 | 0 | 5 | 6 | 10 | 0 |
-| 90d | 2026-09-01 | 13 | 0 | 10 | 10 | 11 | 0 |
-| last180d | 2026-06-03 | 23 | 0 | 17 | 22 | 19 | 0 |
-| 360d | 2025-12-05 | 43 | 0 | 26 | 49 | 29 | 0 |
-| last720d | 2024-12-10 | 86 | 1 | 32 | 146 | 96 | 94 |
+| 30d | 2026-11-01 | 3 | 0 | 2 | 3 | 8 | 2 |
+| last60d | 2026-10-02 | 7 | 0 | 5 | 6 | 10 | 7 |
+| 90d | 2026-09-02 | 13 | 0 | 10 | 10 | 10 | 12 |
+| last180d | 2026-06-04 | 23 | 0 | 17 | 22 | 18 | 21 |
+| 360d | 2025-12-06 | 43 | 0 | 26 | 49 | 29 | 42 |
+| last720d | 2024-12-11 | 86 | 1 | 32 | 146 | 96 | 94 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:13:32Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:56:46Z._
