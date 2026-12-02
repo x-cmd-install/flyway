@@ -30,8 +30,8 @@ Overall score: **4.8 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **SAST** (0/10) — no SAST tool detected
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,227 · **Forks**: 1,637 · **Open issues**: 3,644 · **Contributors**: 123
+- **Stars**: 10,233 · **Forks**: 1,638 · **Open issues**: 3,645 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 321 · **Merged PRs**: 188 · **Open PRs**: 42 · **Closed issues**: 3420 · **Open issues**: 224 · **Commits**: 3275
+- **Releases**: 321 · **Merged PRs**: 188 · **Open PRs**: 46 · **Closed issues**: 3420 · **Open issues**: 225 · **Commits**: 3275
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 0 | 2 | 3 | 8 | 2 |
-| last60d | 2026-10-02 | 7 | 0 | 5 | 6 | 10 | 7 |
-| 90d | 2026-09-02 | 13 | 0 | 10 | 10 | 10 | 12 |
-| last180d | 2026-06-04 | 23 | 0 | 17 | 22 | 18 | 21 |
-| 360d | 2025-12-06 | 43 | 0 | 26 | 49 | 29 | 42 |
-| last720d | 2024-12-11 | 86 | 1 | 32 | 146 | 96 | 94 |
+| 30d | 2026-11-02 | 3 | 0 | 6 | 3 | 9 | 2 |
+| last60d | 2026-10-03 | 7 | 0 | 9 | 6 | 11 | 7 |
+| 90d | 2026-09-03 | 13 | 0 | 13 | 10 | 11 | 12 |
+| last180d | 2026-06-05 | 22 | 0 | 21 | 22 | 19 | 21 |
+| 360d | 2025-12-07 | 43 | 0 | 30 | 49 | 30 | 42 |
+| last720d | 2024-12-12 | 86 | 1 | 36 | 144 | 93 | 94 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:56:46Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:36:53Z._

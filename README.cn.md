@@ -30,8 +30,8 @@ x install flyway
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **SAST** (0/10) — no SAST tool detected
 
 ## 源代码
@@ -48,22 +48,22 @@ x install flyway
 
 ## 流行度
 
-- **Star**: 10,227 · **Fork**: 1,637 · **开放 issue**: 3,644 · **贡献者**: 123
+- **Star**: 10,233 · **Fork**: 1,638 · **开放 issue**: 3,645 · **贡献者**: 123
 
 ## 累计统计
 
-- **发布数**: 321 · **已合并 PR**: 188 · **开放 PR**: 42 · **已关闭 issue**: 3420 · **开放 issue**: 224 · **提交数**: 3275
+- **发布数**: 321 · **已合并 PR**: 188 · **开放 PR**: 46 · **已关闭 issue**: 3420 · **开放 issue**: 225 · **提交数**: 3275
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 0 | 2 | 3 | 8 | 2 |
-| last60d | 2026-10-02 | 7 | 0 | 5 | 6 | 10 | 7 |
-| 90d | 2026-09-02 | 13 | 0 | 10 | 10 | 10 | 12 |
-| last180d | 2026-06-04 | 23 | 0 | 17 | 22 | 18 | 21 |
-| 360d | 2025-12-06 | 43 | 0 | 26 | 49 | 29 | 42 |
-| last720d | 2024-12-11 | 86 | 1 | 32 | 146 | 96 | 94 |
+| 30d | 2026-11-02 | 3 | 0 | 6 | 3 | 9 | 2 |
+| last60d | 2026-10-03 | 7 | 0 | 9 | 6 | 11 | 7 |
+| 90d | 2026-09-03 | 13 | 0 | 13 | 10 | 11 | 12 |
+| last180d | 2026-06-05 | 22 | 0 | 21 | 22 | 19 | 21 |
+| 360d | 2025-12-07 | 43 | 0 | 30 | 49 | 30 | 42 |
+| last720d | 2024-12-12 | 86 | 1 | 36 | 144 | 93 | 94 |
 
 ## Release 资产
 
@@ -86,4 +86,4 @@ flyway 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T15:56:47Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:36:54Z._
