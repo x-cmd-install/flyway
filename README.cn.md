@@ -48,7 +48,7 @@ x install flyway
 
 ## 流行度
 
-- **Star**: 10,241 · **Fork**: 1,639 · **开放 issue**: 3,646 · **贡献者**: 123
+- **Star**: 10,243 · **Fork**: 1,639 · **开放 issue**: 3,646 · **贡献者**: 123
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install flyway
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 0 | 8 | 2 | 9 | 1 |
-| last60d | 2026-10-09 | 6 | 0 | 9 | 3 | 12 | 6 |
-| 90d | 2026-09-09 | 12 | 0 | 14 | 8 | 12 | 11 |
-| last180d | 2026-06-11 | 21 | 0 | 23 | 22 | 20 | 21 |
-| 360d | 2025-12-13 | 42 | 0 | 29 | 49 | 29 | 42 |
-| last720d | 2024-12-18 | 85 | 1 | 38 | 142 | 93 | 93 |
+| 30d | 2026-11-09 | 2 | 0 | 8 | 2 | 9 | 1 |
+| last60d | 2026-10-10 | 6 | 0 | 9 | 3 | 12 | 6 |
+| 90d | 2026-09-10 | 12 | 0 | 13 | 8 | 12 | 11 |
+| last180d | 2026-06-12 | 21 | 0 | 23 | 21 | 20 | 21 |
+| 360d | 2025-12-14 | 42 | 0 | 29 | 49 | 29 | 42 |
+| last720d | 2024-12-19 | 85 | 1 | 38 | 142 | 93 | 93 |
 
 ## Release 资产
 
@@ -77,6 +77,15 @@ x install flyway
 | [flyway-commandline-13.13.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.13.0/flyway-commandline-13.13.0.tar.gz) | 300.4 MiB | `native/unknown` |
 | [flyway-commandline-13.13.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.13.0/flyway-commandline-13.13.0.zip) | 300.4 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/flyway) 上共有 **13** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `13.13.0` | ✅ latest |
+| Nix unstable | `13.3.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 flyway 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `flyway` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -86,4 +95,4 @@ flyway 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:16:16Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:09:35Z._
