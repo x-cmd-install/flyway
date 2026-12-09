@@ -94,6 +94,17 @@
     - roger.qiu@matrix.ai
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: flyway
+  visiblename: flyway
+  version: 13.3.0
+  origversion: null
+  status: outdated
+  summary: Evolve your Database Schema easily and reliably across all your instances
+  maintainers:
+    - roger.qiu@matrix.ai
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: flyway
   visiblename: flyway
