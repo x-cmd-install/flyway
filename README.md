@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 322 · **Merged PRs**: 188 · **Open PRs**: 48 · **Closed issues**: 3421 · **Open issues**: 225 · **Commits**: 3276
+- **Releases**: 322 · **Merged PRs**: 188 · **Open PRs**: 50 · **Closed issues**: 3421 · **Open issues**: 225 · **Commits**: 3276
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 0 | 9 | 2 | 6 | 2 |
-| last60d | 2026-10-13 | 7 | 0 | 10 | 4 | 11 | 7 |
-| 90d | 2026-09-13 | 12 | 0 | 14 | 9 | 11 | 12 |
-| last180d | 2026-06-15 | 22 | 0 | 23 | 22 | 18 | 22 |
-| 360d | 2025-12-17 | 43 | 0 | 30 | 49 | 28 | 43 |
-| last720d | 2024-12-22 | 86 | 1 | 39 | 143 | 92 | 94 |
+| 30d | 2026-11-13 | 2 | 0 | 10 | 0 | 6 | 1 |
+| last60d | 2026-10-14 | 7 | 0 | 12 | 4 | 11 | 6 |
+| 90d | 2026-09-14 | 12 | 0 | 16 | 9 | 11 | 11 |
+| last180d | 2026-06-16 | 22 | 0 | 25 | 22 | 18 | 21 |
+| 360d | 2025-12-18 | 43 | 0 | 32 | 49 | 28 | 41 |
+| last720d | 2024-12-23 | 86 | 1 | 41 | 143 | 92 | 94 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:05Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:14:59Z._
