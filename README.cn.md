@@ -14,14 +14,14 @@ x install flyway
 
 ## 代码洞察
 
-合计: **73,990** 行代码（覆盖前 5 种语言、共 **921** 个文件）。
+合计: **74,927** 行代码（覆盖前 5 种语言、共 **930** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 51,534 | 24,095 | 9,122 | 821 |
-| Html | 12,924 | 5 | 1,203 | 32 |
-| Xml | 5,415 | 164 | 160 | 57 |
-| Json | 2,033 | 0 | 0 | 1 |
+| Java | 52,549 | 24,266 | 9,254 | 830 |
+| Html | 12,952 | 5 | 1,211 | 32 |
+| Xml | 5,308 | 164 | 160 | 57 |
+| Json | 2,034 | 0 | 0 | 1 |
 | Python | 634 | 10 | 124 | 10 |
 
 ## OpenSSF Scorecard 评分
@@ -42,40 +42,40 @@ x install flyway
 
 ## 发布
 
-- **最新版本**: `flyway-13.14.0` (2026-12-10)
-- **最近提交**: 2026-12-10
+- **最新版本**: `flyway-13.15.0` (2026-12-16)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 10,255 · **Fork**: 1,641 · **开放 issue**: 3,646 · **贡献者**: 123
+- **Star**: 10,256 · **Fork**: 1,640 · **开放 issue**: 3,646 · **贡献者**: 123
 
 ## 累计统计
 
-- **发布数**: 322 · **已合并 PR**: 188 · **开放 PR**: 50 · **已关闭 issue**: 3421 · **开放 issue**: 225 · **提交数**: 3276
+- **发布数**: 323 · **已合并 PR**: 188 · **开放 PR**: 50 · **已关闭 issue**: 3421 · **开放 issue**: 225 · **提交数**: 3277
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 0 | 10 | 0 | 6 | 1 |
-| last60d | 2026-10-16 | 6 | 0 | 12 | 4 | 11 | 6 |
-| 90d | 2026-09-16 | 11 | 0 | 14 | 9 | 11 | 11 |
-| last180d | 2026-06-18 | 22 | 0 | 25 | 21 | 18 | 21 |
-| 360d | 2025-12-20 | 42 | 0 | 32 | 49 | 28 | 41 |
-| last720d | 2024-12-25 | 86 | 1 | 41 | 143 | 92 | 94 |
+| 30d | 2026-11-16 | 3 | 0 | 10 | 0 | 6 | 2 |
+| last60d | 2026-10-17 | 7 | 0 | 12 | 4 | 11 | 7 |
+| 90d | 2026-09-17 | 12 | 0 | 14 | 9 | 11 | 12 |
+| last180d | 2026-06-19 | 22 | 0 | 25 | 21 | 17 | 22 |
+| 360d | 2025-12-21 | 43 | 0 | 32 | 49 | 28 | 42 |
+| last720d | 2024-12-26 | 87 | 1 | 41 | 143 | 92 | 95 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [flyway-commandline-13.14.0-linux-alpine-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-linux-alpine-x64.tar.gz) | 360.5 MiB | `native/unknown` |
-| [flyway-commandline-13.14.0-linux-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-linux-x64.tar.gz) | 361.2 MiB | `native/unknown` |
-| [flyway-commandline-13.14.0-macosx-arm64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-macosx-arm64.tar.gz) | 355.8 MiB | `native/darwin/arm64` |
-| [flyway-commandline-13.14.0-macosx-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-macosx-x64.tar.gz) | 342.1 MiB | `native/darwin/x64` |
-| [flyway-commandline-13.14.0-windows-x64.zip](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-windows-x64.zip) | 357.8 MiB | `native/win/x64` |
-| [flyway-commandline-13.14.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0.tar.gz) | 301.9 MiB | `native/unknown` |
-| [flyway-commandline-13.14.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0.zip) | 301.9 MiB | `other` |
+| [flyway-commandline-13.15.0-linux-alpine-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-linux-alpine-x64.tar.gz) | 360.5 MiB | `native/unknown` |
+| [flyway-commandline-13.15.0-linux-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-linux-x64.tar.gz) | 361.3 MiB | `native/unknown` |
+| [flyway-commandline-13.15.0-macosx-arm64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-macosx-arm64.tar.gz) | 355.9 MiB | `native/darwin/arm64` |
+| [flyway-commandline-13.15.0-macosx-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-macosx-x64.tar.gz) | 342.2 MiB | `native/darwin/x64` |
+| [flyway-commandline-13.15.0-windows-x64.zip](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-windows-x64.zip) | 357.9 MiB | `native/win/x64` |
+| [flyway-commandline-13.15.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.tar.gz) | 301.9 MiB | `native/unknown` |
+| [flyway-commandline-13.15.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.zip) | 302.0 MiB | `other` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ flyway 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T20:40:25Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T14:04:45Z._

@@ -14,14 +14,14 @@ x install flyway
 
 ## Code insight
 
-Total: **73,990** lines of code across **921** files in the top 5 languages.
+Total: **74,927** lines of code across **930** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 51,534 | 24,095 | 9,122 | 821 |
-| Html | 12,924 | 5 | 1,203 | 32 |
-| Xml | 5,415 | 164 | 160 | 57 |
-| Json | 2,033 | 0 | 0 | 1 |
+| Java | 52,549 | 24,266 | 9,254 | 830 |
+| Html | 12,952 | 5 | 1,211 | 32 |
+| Xml | 5,308 | 164 | 160 | 57 |
+| Json | 2,034 | 0 | 0 | 1 |
 | Python | 634 | 10 | 124 | 10 |
 
 ## OpenSSF Scorecard
@@ -42,40 +42,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `flyway-13.14.0` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Latest**: `flyway-13.15.0` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,255 · **Forks**: 1,641 · **Open issues**: 3,646 · **Contributors**: 123
+- **Stars**: 10,256 · **Forks**: 1,640 · **Open issues**: 3,646 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 322 · **Merged PRs**: 188 · **Open PRs**: 50 · **Closed issues**: 3421 · **Open issues**: 225 · **Commits**: 3276
+- **Releases**: 323 · **Merged PRs**: 188 · **Open PRs**: 50 · **Closed issues**: 3421 · **Open issues**: 225 · **Commits**: 3277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 0 | 10 | 0 | 6 | 1 |
-| last60d | 2026-10-16 | 6 | 0 | 12 | 4 | 11 | 6 |
-| 90d | 2026-09-16 | 11 | 0 | 14 | 9 | 11 | 11 |
-| last180d | 2026-06-18 | 22 | 0 | 25 | 21 | 18 | 21 |
-| 360d | 2025-12-20 | 42 | 0 | 32 | 49 | 28 | 41 |
-| last720d | 2024-12-25 | 86 | 1 | 41 | 143 | 92 | 94 |
+| 30d | 2026-11-16 | 3 | 0 | 10 | 0 | 6 | 2 |
+| last60d | 2026-10-17 | 7 | 0 | 12 | 4 | 11 | 7 |
+| 90d | 2026-09-17 | 12 | 0 | 14 | 9 | 11 | 12 |
+| last180d | 2026-06-19 | 22 | 0 | 25 | 21 | 17 | 22 |
+| 360d | 2025-12-21 | 43 | 0 | 32 | 49 | 28 | 42 |
+| last720d | 2024-12-26 | 87 | 1 | 41 | 143 | 92 | 95 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [flyway-commandline-13.14.0-linux-alpine-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-linux-alpine-x64.tar.gz) | 360.5 MiB | `native/unknown` |
-| [flyway-commandline-13.14.0-linux-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-linux-x64.tar.gz) | 361.2 MiB | `native/unknown` |
-| [flyway-commandline-13.14.0-macosx-arm64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-macosx-arm64.tar.gz) | 355.8 MiB | `native/darwin/arm64` |
-| [flyway-commandline-13.14.0-macosx-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-macosx-x64.tar.gz) | 342.1 MiB | `native/darwin/x64` |
-| [flyway-commandline-13.14.0-windows-x64.zip](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0-windows-x64.zip) | 357.8 MiB | `native/win/x64` |
-| [flyway-commandline-13.14.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0.tar.gz) | 301.9 MiB | `native/unknown` |
-| [flyway-commandline-13.14.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.14.0/flyway-commandline-13.14.0.zip) | 301.9 MiB | `other` |
+| [flyway-commandline-13.15.0-linux-alpine-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-linux-alpine-x64.tar.gz) | 360.5 MiB | `native/unknown` |
+| [flyway-commandline-13.15.0-linux-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-linux-x64.tar.gz) | 361.3 MiB | `native/unknown` |
+| [flyway-commandline-13.15.0-macosx-arm64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-macosx-arm64.tar.gz) | 355.9 MiB | `native/darwin/arm64` |
+| [flyway-commandline-13.15.0-macosx-x64.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-macosx-x64.tar.gz) | 342.2 MiB | `native/darwin/x64` |
+| [flyway-commandline-13.15.0-windows-x64.zip](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0-windows-x64.zip) | 357.9 MiB | `native/win/x64` |
+| [flyway-commandline-13.15.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.tar.gz) | 301.9 MiB | `native/unknown` |
+| [flyway-commandline-13.15.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.zip) | 302.0 MiB | `other` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:40:23Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:04:44Z._
