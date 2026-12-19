@@ -4,7 +4,7 @@
   visiblename: flyway
   version: 13.13.0
   origversion: 13.13.0-1
-  status: newest
+  status: outdated
   summary: Database migration utility written Java, supporting a wide range of databases
   maintainers:
     - minus@aur
@@ -20,7 +20,7 @@
 - repo: homebrew
   srcname: flyway
   visiblename: flyway
-  version: 13.13.0
+  version: 13.15.0
   origversion: null
   status: newest
   summary: Database version control to control migrations
@@ -120,7 +120,7 @@
   subrepo: main
   binname: flyway
   visiblename: flyway
-  version: 13.13.0
+  version: 13.15.0
   origversion: null
   status: newest
   licenses:
@@ -130,7 +130,7 @@
   visiblename: Flyway
   version: 13.13.0
   origversion: null
-  status: newest
+  status: outdated
   summary: database migration tool
   licenses:
     - Apache License 2.0
