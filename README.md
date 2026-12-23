@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,262 · **Forks**: 1,640 · **Open issues**: 3,646 · **Contributors**: 123
+- **Stars**: 10,263 · **Forks**: 1,641 · **Open issues**: 3,646 · **Contributors**: 123
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 0 | 10 | 0 | 4 | 2 |
-| last60d | 2026-10-23 | 6 | 0 | 12 | 4 | 9 | 6 |
-| 90d | 2026-09-23 | 12 | 0 | 15 | 8 | 11 | 11 |
-| last180d | 2026-06-25 | 22 | 0 | 25 | 19 | 17 | 22 |
-| 360d | 2025-12-27 | 42 | 0 | 33 | 48 | 28 | 42 |
-| last720d | 2025-01-01 | 87 | 1 | 42 | 142 | 90 | 95 |
+| 30d | 2026-11-23 | 2 | 0 | 10 | 0 | 3 | 2 |
+| last60d | 2026-10-24 | 6 | 0 | 12 | 4 | 9 | 6 |
+| 90d | 2026-09-24 | 12 | 0 | 15 | 8 | 11 | 11 |
+| last180d | 2026-06-26 | 22 | 0 | 25 | 19 | 17 | 22 |
+| 360d | 2025-12-28 | 42 | 0 | 33 | 48 | 28 | 42 |
+| last720d | 2025-01-02 | 87 | 1 | 42 | 141 | 90 | 95 |
 
 ## Release assets
 
@@ -77,15 +77,6 @@ Lowest-scoring checks:
 | [flyway-commandline-13.15.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.tar.gz) | 301.9 MiB | `native/unknown` |
 | [flyway-commandline-13.15.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.zip) | 302.0 MiB | `other` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/flyway). **2** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `13.15.0` | ✅ latest |
-| Nix unstable | `13.3.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `flyway` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +86,4 @@ Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:34:14Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:16Z._
