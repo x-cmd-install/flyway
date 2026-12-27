@@ -125,12 +125,15 @@
   status: newest
   licenses:
     - Apache-2.0
-- repo: wikidata
-  srcname: Q21113187
-  visiblename: Flyway
+- repo: vaur
+  srcname: flyway
+  binname: flyway
+  visiblename: flyway
   version: 13.13.0
-  origversion: null
+  origversion: 13.13.0-1
   status: outdated
-  summary: database migration tool
+  summary: Database migration utility written Java, supporting a wide range of databases
+  maintainers:
+    - minus@aur
   licenses:
-    - Apache License 2.0
+    - Apache-2.0
