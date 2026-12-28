@@ -48,22 +48,22 @@ x install flyway
 
 ## 流行度
 
-- **Star**: 10,265 · **Fork**: 1,638 · **开放 issue**: 3,649 · **贡献者**: 123
+- **Star**: 10,266 · **Fork**: 1,638 · **开放 issue**: 3,650 · **贡献者**: 123
 
 ## 累计统计
 
-- **发布数**: 323 · **已合并 PR**: 188 · **开放 PR**: 53 · **已关闭 issue**: 3422 · **开放 issue**: 227 · **提交数**: 3277
+- **发布数**: 323 · **已合并 PR**: 188 · **开放 PR**: 53 · **已关闭 issue**: 3422 · **开放 issue**: 228 · **提交数**: 3277
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 0 | 12 | 0 | 5 | 2 |
-| last60d | 2026-10-28 | 6 | 0 | 14 | 4 | 12 | 6 |
-| 90d | 2026-09-28 | 11 | 0 | 17 | 8 | 14 | 11 |
-| last180d | 2026-06-30 | 22 | 0 | 26 | 18 | 20 | 22 |
-| 360d | 2026-01-01 | 42 | 0 | 35 | 48 | 31 | 42 |
-| last720d | 2025-01-06 | 87 | 1 | 44 | 141 | 93 | 95 |
+| 30d | 2026-11-28 | 2 | 0 | 12 | 0 | 6 | 2 |
+| last60d | 2026-10-29 | 6 | 0 | 14 | 4 | 13 | 5 |
+| 90d | 2026-09-29 | 11 | 0 | 17 | 8 | 15 | 9 |
+| last180d | 2026-07-01 | 21 | 0 | 26 | 18 | 21 | 21 |
+| 360d | 2026-01-02 | 42 | 0 | 35 | 47 | 32 | 42 |
+| last720d | 2025-01-07 | 87 | 1 | 44 | 141 | 94 | 95 |
 
 ## Release 资产
 
@@ -77,15 +77,6 @@ x install flyway
 | [flyway-commandline-13.15.0.tar.gz](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.tar.gz) | 301.9 MiB | `native/unknown` |
 | [flyway-commandline-13.15.0.zip](https://github.com/flyway/flyway/releases/download/flyway-13.15.0/flyway-commandline-13.15.0.zip) | 302.0 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/flyway) 上共有 **13** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `13.15.0` | ✅ latest |
-| Nix unstable | `13.3.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 flyway 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `flyway` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +86,4 @@ flyway 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:31:32Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:01:36Z._
