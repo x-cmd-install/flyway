@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 0 | 12 | 0 | 6 | 2 |
-| last60d | 2026-10-30 | 6 | 0 | 14 | 4 | 13 | 5 |
-| 90d | 2026-09-30 | 10 | 0 | 17 | 8 | 15 | 9 |
-| last180d | 2026-07-02 | 21 | 0 | 26 | 17 | 21 | 21 |
-| 360d | 2026-01-03 | 42 | 0 | 35 | 47 | 32 | 42 |
-| last720d | 2025-01-08 | 86 | 1 | 44 | 141 | 93 | 94 |
+| 30d | 2026-11-30 | 2 | 0 | 12 | 0 | 6 | 2 |
+| last60d | 2026-10-31 | 5 | 0 | 14 | 4 | 13 | 5 |
+| 90d | 2026-10-01 | 10 | 0 | 17 | 7 | 15 | 9 |
+| last180d | 2026-07-03 | 21 | 0 | 26 | 17 | 21 | 21 |
+| 360d | 2026-01-04 | 42 | 0 | 35 | 47 | 32 | 42 |
+| last720d | 2025-01-09 | 86 | 1 | 44 | 140 | 93 | 94 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for flyway lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:57:46Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:03:44Z._
